@@ -1,4 +1,4 @@
-When the user request data stored in the server of any device (like Cardiodick, Oxymeter...) an activity
+When the user request data stored in the server of any device (like Cardiodock, Oxymeter...) an activity
 with a ListView is launched. 
 
 When user request settings app show a different activity, regarding the settings requested.
